@@ -1,0 +1,119 @@
+---
+import ContactCTA from '../components/ContactCTA.astro';
+import Hero from '../components/Hero.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About | David Fernando Chávez" description="About David Fernando Chávez - Software Engineer and Full Stack Developer">
+	<div class="stack gap-20">
+		<main class="wrapper about">
+			<Hero 
+				title=
+				"<span data-en='About' data-es='Acerca de'>About</span>"
+				tagline="<span data-en='Thanks for stopping by. Read below to learn more about myself and my background.' data-es='Gracias por visitar. Lee a continuación para conocer más sobre mí y mi experiencia.'>Thanks for stopping by. Read below to learn more about myself and my background.</span>"
+			>
+				<img
+					width="1553"
+					height="873"
+					src="/assets/david-estropical.jpeg"
+					alt="David Fernando Chávez at work as a Software Engineer"
+				/>
+			</Hero>
+
+			<section>
+				<h2 class="section-title"><span data-en="Background" data-es="Antecedentes">Background</span></h2>
+				<div class="content">
+					<p>
+						<span data-en="I am a Software Engineer with over 4 years of experience in full-stack development, specializing in C# .NET, Angular, and cloud technologies. Currently working at Banco Sol, I have contributed to multiple enterprise projects involving microservices, SAP integrations, and modern web applications." data-es="Soy Ingeniero de Software con más de 4 años de experiencia en desarrollo full-stack, especializándome en C# .NET, Angular y tecnologías en la nube. Actualmente trabajo en Banco Sol, donde he contribuido a múltiples proyectos empresariales involucrando microservicios, integraciones SAP y aplicaciones web modernas.">I am a Software Engineer with over 4 years of experience in full-stack development, specializing in C# .NET, Angular, and cloud technologies. Currently working at Banco Sol, I have contributed to multiple enterprise projects involving microservices, SAP integrations, and modern web applications.</span>
+					</p>
+					<p>
+						<span data-en="My professional journey includes working with companies like Full Assistance, Sitec, Sintesis, and Estropical, where I've developed expertise in microservices architecture, Docker containerization, Azure cloud services, and SAP integrations. I'm passionate about clean code, SOLID principles, and agile methodologies." data-es="Mi trayectoria profesional incluye trabajar con empresas como Full Assistance, Sitec, Sintesis y Estropical, donde he desarrollado experiencia en arquitectura de microservicios, containerización con Docker, servicios en la nube de Azure e integraciones SAP. Me apasiona el código limpio, principios SOLID y metodologías ágiles.">My professional journey includes working with companies like Full Assistance, Sitec, Sintesis, and Estropical, where I've developed expertise in microservices architecture, Docker containerization, Azure cloud services, and SAP integrations. I'm passionate about clean code, SOLID principles, and agile methodologies.</span>
+					</p>
+					<p>
+						<span data-en="I hold a Bachelor's degree in Systems Engineering from Universidad Nur and have completed various certifications including Cisco and Expert in Business Management. I'm committed to continuous learning and staying current with the latest technologies in software development." data-es="Tengo una Licenciatura en Ingeniería de Sistemas de la Universidad Nur y he completado varias certificaciones incluyendo Cisco y Experto en Gerencia de Empresas. Estoy comprometido con el aprendizaje continuo y mantenerme actualizado con las últimas tecnologías en desarrollo de software.">I hold a Bachelor's degree in Systems Engineering from Universidad Nur and have completed various certifications including Cisco and Expert in Business Management. I'm committed to continuous learning and staying current with the latest technologies in software development.</span>
+					</p>
+				</div>
+			</section>
+			<section>
+				<h2 class="section-title"><span data-en="Education" data-es="Educación">Education</span></h2>
+				<div class="content">
+					<p><span data-en="Bachelor's Degree in Systems Engineering - Universidad Nur, Santa Cruz, Bolivia (2017-2021)" data-es="Licenciatura en Ingeniería de Sistemas - Universidad Nur, Santa Cruz, Bolivia (2017-2021)">Bachelor's Degree in Systems Engineering - Universidad Nur, Santa Cruz, Bolivia (2017-2021)</span></p>
+					<p><span data-en="Diploma in Microservices Architecture - Universidad Nur (December 2024 - May 2025)" data-es="Diplomado en Arquitectura con Microservicios - Universidad Nur (Diciembre 2024 - Mayo 2025)">Diploma in Microservices Architecture - Universidad Nur (December 2024 - May 2025)</span></p>
+					<p><span data-en="High School - Colegio Cristo Rey, Santa Cruz, Bolivia (2004-2016)" data-es="Educación Secundaria - Colegio Cristo Rey, Santa Cruz, Bolivia (2004-2016)">High School - Colegio Cristo Rey, Santa Cruz, Bolivia (2004-2016)</span></p>
+					<p><span data-en="Certifications: Cisco Certified, Expert in Business Management (EPG Consulting)" data-es="Certificaciones: Cisco Certified, Experto en Gerencia de Empresas (EPG Consulting)">Certifications: Cisco Certified, Expert in Business Management (EPG Consulting)</span></p>
+
+				</div>
+			</section>
+			<section>
+				<h2 class="section-title"><span data-en="Skills" data-es="Habilidades">Skills</span></h2>
+				<div class="content">
+					<p><span data-en="Programming Languages: C# .NET 8, Java, Python, JavaScript, PHP" data-es="Lenguajes de Programación: C# .NET 8, Java, Python, JavaScript, PHP">Programming Languages: C# .NET 8, Java, Python, JavaScript, PHP</span></p>
+					<p><span data-en="Frontend: Angular 16+, React, HTML5, CSS3, Laravel, Django" data-es="Frontend: Angular 16+, React, HTML5, CSS3, Laravel, Django">Frontend: Angular 16+, React, HTML5, CSS3, Laravel, Django</span></p>
+					<p><span data-en="Databases: PostgreSQL, MySQL, SQLite, MongoDB" data-es="Bases de Datos: PostgreSQL, MySQL, SQLite, MongoDB">Databases: PostgreSQL, MySQL, SQLite, MongoDB</span></p>
+					<p><span data-en="Cloud & DevOps: Docker, Azure Container Apps, Azure DevOps, Redis, RabbitMQ" data-es="Cloud y DevOps: Docker, Azure Container Apps, Azure DevOps, Redis, RabbitMQ">Cloud & DevOps: Docker, Azure Container Apps, Azure DevOps, Redis, RabbitMQ</span></p>
+					<p><span data-en="Testing: Unit Testing, Selenium, Appium, TDD" data-es="Testing: Pruebas Unitarias, Selenium, Appium, TDD">Testing: Unit Testing, Selenium, Appium, TDD</span></p>
+				</div>
+			</section>
+		</main>
+
+		<ContactCTA />
+	</div>
+</BaseLayout>
+
+<style>
+	.about {
+		display: flex;
+		flex-direction: column;
+		gap: 3.5rem;
+	}
+
+	img {
+		margin-top: 1.5rem;
+		border-radius: 1.5rem;
+		box-shadow: var(--shadow-md);
+	}
+
+	section {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		color: var(--gray-200);
+	}
+
+	.section-title {
+		grid-column-start: 1;
+		font-size: var(--text-xl);
+		color: var(--gray-0);
+	}
+
+	.content {
+		grid-column: 2 / 4;
+	}
+
+	.content :global(a) {
+		text-decoration: 1px solid underline transparent;
+		text-underline-offset: 0.25em;
+		transition: text-decoration-color var(--theme-transition);
+	}
+
+	.content :global(a:hover),
+	.content :global(a:focus) {
+		text-decoration-color: currentColor;
+	}
+
+	@media (min-width: 50em) {
+		.about {
+			display: grid;
+			grid-template-columns: 1fr 60% 1fr;
+		}
+
+		.about > :global(:first-child) {
+			grid-column-start: 2;
+		}
+
+		section {
+			display: contents;
+			font-size: var(--text-lg);
+		}
+	}
+</style>

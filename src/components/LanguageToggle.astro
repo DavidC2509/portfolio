@@ -1,0 +1,84 @@
+---
+// Language toggle component for English/Spanish
+---
+
+<button id="language-toggle" class="language-toggle" aria-label="Toggle language">
+	<span class="language-text">ES</span>
+	<span class="language-text hidden">EN</span>
+</button>
+
+<style>
+	.language-toggle {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.5rem;
+		height: 2.5rem;
+		border: 1px solid var(--gray-700);
+		border-radius: 0.5rem;
+		background: var(--gray-900);
+		color: var(--gray-300);
+		font-size: 0.875rem;
+		font-weight: 600;
+		cursor: pointer;
+		transition: all 0.2s ease;
+	}
+
+	.language-toggle:hover {
+		border-color: var(--accent-regular);
+		color: var(--accent-regular);
+		background: var(--gray-800);
+	}
+
+	.language-text {
+		transition: opacity 0.2s ease;
+	}
+
+	.language-text.hidden {
+		opacity: 0;
+		position: absolute;
+	}
+
+	@media (min-width: 50em) {
+		.language-toggle {
+			width: 3rem;
+			height: 3rem;
+			font-size: 1rem;
+		}
+	}
+</style>
+
+<script>
+	// Language toggle functionality
+	document.addEventListener('DOMContentLoaded', () => {
+		const toggle = document.getElementById('language-toggle');
+		const currentLang = localStorage.getItem('language') || 'en';
+		
+		// Set initial language
+		document.documentElement.lang = currentLang;
+		updateLanguageDisplay(currentLang);
+		
+		toggle?.addEventListener('click', () => {
+			const newLang = document.documentElement.lang === 'en' ? 'es' : 'en';
+			document.documentElement.lang = newLang;
+			localStorage.setItem('language', newLang);
+			updateLanguageDisplay(newLang);
+			
+			// Trigger custom event for other components
+			window.dispatchEvent(new CustomEvent('languageChanged', { 
+				detail: { language: newLang } 
+			}));
+		});
+		
+		function updateLanguageDisplay(lang: string) {
+			const spans = toggle?.querySelectorAll('.language-text');
+			if (spans) {
+				spans.forEach(span => span.classList.add('hidden'));
+				const activeSpan = Array.from(spans).find(span => 
+					span.textContent === lang.toUpperCase()
+				);
+				activeSpan?.classList.remove('hidden');
+			}
+		}
+	});
+</script>

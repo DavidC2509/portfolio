@@ -1,0 +1,37 @@
+---
+import { getCollection } from 'astro:content';
+import ContactCTA from '../components/ContactCTA.astro';
+import Grid from '../components/Grid.astro';
+import Hero from '../components/Hero.astro';
+import PortfolioPreview from '../components/PortfolioPreview.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const projects = (await getCollection('work')).sort(
+	(a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf(),
+);
+---
+
+<BaseLayout
+	title="<span data-en='My Work' data-es='Mi Trabajo'>My Work</span> | David Fernando Chávez"
+	description="<span data-en='Learn about David Fernando Chávez work experience and professional projects' data-es='Conoce la experiencia laboral y proyectos profesionales de David Fernando Chávez'>Learn about David Fernando Chávez work experience and professional projects</span>"
+>
+	<div class="stack gap-20">
+		<main class="wrapper stack gap-8">
+			<Hero
+				title="<span data-en='My Work' data-es='Mi Trabajo'>My Work</span>"
+				tagline="<span data-en='See my professional experiences and projects from the companies I've worked with below.' data-es='Echa un vistazo a mis experiencias profesionales y proyectos de las empresas en las que he trabajado a continuación.'>See my professional experiences and projects from the companies I've worked with below.</span>"
+				align="start"
+			/>
+			<Grid variant="offset">
+				{
+					projects.map((project) => (
+						<li>
+							<PortfolioPreview project={project} />
+						</li>
+					))
+				}
+			</Grid>
+		</main>
+		<ContactCTA />
+	</div>
+</BaseLayout>

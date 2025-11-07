@@ -1,0 +1,62 @@
+---
+import Icon from './Icon.astro';
+---
+
+<section class="box skills">
+	<div class="stack gap-2 lg:gap-4">
+		<Icon icon="terminal-window" color="var(--accent-regular)" size="2.5rem" gradient />
+		<h2><span data-en="Full Stack Development" data-es="Desarrollo Full Stack">Full Stack Development</span></h2>
+		<p><span data-en="C# .NET 8, Angular 16+, React, Java, Python, JavaScript with modern frameworks and microservices architecture." data-es="C# .NET 8, Angular 16+, React, Java, Python, JavaScript con frameworks modernos y arquitectura de microservicios.">C# .NET 8, Angular 16+, React, Java, Python, JavaScript with modern frameworks and microservices architecture.</span></p>
+	</div>
+	<div class="stack gap-2 lg:gap-4">
+		<Icon icon="trophy" color="var(--accent-regular)" size="2.5rem" gradient />
+		<h2><span data-en="Cloud & DevOps" data-es="Cloud y DevOps">Cloud & DevOps</span></h2>
+		<p><span data-en="Docker, Azure Container Apps, Azure DevOps, CI/CD pipelines, and cloud-native application development." data-es="Docker, Azure Container Apps, Azure DevOps, pipelines CI/CD y desarrollo de aplicaciones nativas en la nube.">Docker, Azure Container Apps, Azure DevOps, CI/CD pipelines, and cloud-native application development.</span></p>
+	</div>
+	<div class="stack gap-2 lg:gap-4">
+		<Icon icon="strategy" color="var(--accent-regular)" size="2.5rem" gradient />
+		<h2><span data-en="Database & Integration" data-es="Base de Datos e Integración">Database & Integration</span></h2>
+		<p><span data-en="PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, and SAP integrations with clean architecture patterns." data-es="PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ e integraciones SAP con patrones de arquitectura limpia.">PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, and SAP integrations with clean architecture patterns.</span></p>
+	</div>
+</section>
+
+<style>
+	.box {
+		border: 1px solid var(--gray-800);
+		border-radius: 0.75rem;
+		padding: 1.5rem;
+		background-color: var(--gray-999_40);
+		box-shadow: var(--shadow-sm);
+	}
+
+	.skills {
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.skills h2 {
+		font-size: var(--text-lg);
+	}
+
+	.skills p {
+		color: var(--gray-400);
+	}
+
+	@media (min-width: 50em) {
+		.box {
+			border-radius: 1.5rem;
+			padding: 2.5rem;
+		}
+
+		.skills {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 5rem;
+		}
+
+		.skills h2 {
+			font-size: var(--text-2xl);
+		}
+	}
+</style>

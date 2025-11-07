@@ -1,0 +1,5 @@
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      195     146     194      20880  cons0     197609 18:29:55 /usr/bin/xargs
+      146       1     146      19620  cons0     197609 18:29:45 /usr/bin/bash
+      196     195     194      22812  cons0     197609 18:29:56 /usr/bin/xargs
+      194     146     194       4176  cons0     197609 18:29:55 /usr/bin/PS
